@@ -12,3 +12,5 @@ commands:
 permissions:
   baccarat.play:
     default: true
+  baccarat.admin:
+    default: op
