@@ -1,0 +1,14 @@
+name: Baccarat
+version: '1.0'
+main: vn.baccarat.BaccaratPlugin
+api-version: '26.3'
+depend: [Vault]
+commands:
+  baccarat:
+    description: Chơi baccarat bằng tiền trong game
+    usage: /baccarat [con|cai|hoa tiền]
+    aliases: [bac]
+    permission: baccarat.play
+permissions:
+  baccarat.play:
+    default: true

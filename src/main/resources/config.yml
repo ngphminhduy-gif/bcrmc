@@ -1,0 +1,8 @@
+min-bet: 100
+max-bet: 10000
+session-seconds: 30
+# Hệ số trả lại (gồm tiền gốc)
+payout:
+  con: 2.0
+  cai: 1.95
+  hoa: 9.0
